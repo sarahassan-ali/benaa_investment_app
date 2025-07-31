@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "381285303",
+    "project_id": "benaa1app",
+    "storage_bucket": "benaa1app.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:381285303:android:062bb79ccee9d742806e32",
+        "android_client_info": {
+          "package_name": "com.example.investment_web_app_v2"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBeUlL7nLK6VX4Jv9pP2m5v8K8MnaYdxZI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
