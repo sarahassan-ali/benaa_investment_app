@@ -1,1 +1,39 @@
-{"flutter":{"platforms":{"android":{"default":{"projectId":"benaa1app","appId":"1:381285303:android:062bb79ccee9d742806e32","fileOutput":"android/app/google-services.json"}},"dart":{"lib/firebase_options.dart":{"projectId":"benaa1app","configurations":{"android":"1:381285303:android:062bb79ccee9d742806e32","ios":"1:381285303:ios:1a13221abb11903d806e32","macos":"1:381285303:ios:1a13221abb11903d806e32","web":"1:381285303:web:089f06bcf51cdd8a806e32","windows":"1:381285303:web:34b1933a6dd0f314806e32"}}}}}}
+{
+  "flutter": {
+    "platforms": {
+      "android": {
+        "default": {
+          "projectId": "benaa1app",
+          "appId": "1:381285303:android:062bb79ccee9d742806e32",
+          "fileOutput": "android/app/google-services.json"
+        }
+      },
+      "dart": {
+        "lib/firebase_options.dart": {
+          "projectId": "benaa1app",
+          "configurations": {
+            "android": "1:381285303:android:062bb79ccee9d742806e32",
+            "ios": "1:381285303:ios:1a13221abb11903d806e32",
+            "macos": "1:381285303:ios:1a13221abb11903d806e32",
+            "web": "1:381285303:web:089f06bcf51cdd8a806e32",
+            "windows": "1:381285303:web:34b1933a6dd0f314806e32"
+          }
+        }
+      }
+    }
+  },
+  "hosting": {
+    "public": "build/web",
+    "ignore": [
+      "firebase.json",
+      "**/.*",
+      "**/node_modules/**"
+    ],
+    "rewrites": [
+      {
+        "source": "**",
+        "destination": "/index.html"
+      }
+    ]
+  }
+}
